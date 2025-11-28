@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Mukta", sans-serif;
+}
+
+/* header contain  logo and option  */
+
+header {
+    width: 100%;
+    height: 60px;
+    background: #161313;
+    color: #fff;
+    display: flex;
+}
+
+
+/* logo section  */
+.logo {
+    width: 150px;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+}
+
+.logo img {
+    width: 60px;
+    border-radius: 50%;
+    object-fit: fill;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.logo p {
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.logo:hover {
+    cursor: pointer;
+}
+
+/* option section in header  */
+
+.nav-bar {
+    width: 150px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-bar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 5px;
+}
+
+.nav-bar ul li {
+    padding: 0 20px;
+}
+
+li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* body containing song */
+
+.song-container {
+    min-height: 60.55vh;
+    font-family: "Poppins", sans-serif;
+    background: #000;
+    color: #fff;
+    display: flex;
+    background-image: url(https://i.pinimg.com/originals/cf/ea/13/cfea13b1b0bb7b01311833d9629d31a9.jpg);
+    background-size: cover;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 14px;
+    padding: 34px;
+}
+
+/* song contol section  */
+
+.song-bottom {
+    height: 100px;
+    background: #000;
+    color: #fff;
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#progressBar {
+    width: 80vw;
+    height: 50px;
+    text-align: center;
+}
+
+.song-control {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 2rem;
+}
+
+.song-control i:hover {
+    cursor: pointer;
+}
+
+/* song inside the .song-container  */
+.song-list {
+    width: 50%;
+    height: 100%;
+}
+
+.song-item {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #000;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+}
+
+.song-item img {
+    width: 43px;
+    margin: 0 23px;
+}

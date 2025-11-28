@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="content-body">
+            <div class="screen-space">
+                <input type="text" id="screen">
+            </div>
+
+            <div class="button-space">
+                <button id="btn1" onclick="btnclick('7')">7</button>
+                <button id="btn2" onclick="btnclick('8')">8</button>
+                <button id="btn3" onclick="btnclick('9')">9</button>
+                <button id="btn4" onclick="btnopr('/')">/</button>
+                <button id="btn5" onclick="btnclick('4')">4</button>
+                <button id="btn6" onclick="btnclick('5')">5</button>
+                <button id="btn7" onclick="btnclick('6')">6</button>
+                <button id="btn8" onclick="btnopr('*')">x</button>
+                <button id="btn9" onclick="btnclick('1')">1</button>
+                <button id="btn10" onclick="btnclick('2')">2</button>
+                <button id="btn11" onclick="btnclick('3')">3</button>
+                <button id="btn12" onclick="btnopr('+')">+</button>
+                <button id="btn13" onclick="btnclr('C')">C</button>
+                <button id="btn14" onclick="btnclick('0')">0</button>
+                <button id="btn15" onclick="btneql('=')">=</button>
+                <button id="btn16" onclick="btnopr('-')">-</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
